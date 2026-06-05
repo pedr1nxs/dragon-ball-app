@@ -1,0 +1,131 @@
+body{
+    background-color: rgb(83, 82, 82);
+}
+
+@keyframes aparecer {
+    from{
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.cards img{
+    width: 100%;
+    max-width: 150px;
+    background-color: aliceblue;
+    padding: 8px;
+    border-radius: 8px;
+}
+.cards img:hover{
+    background-color: rgb(231, 232, 233);
+}
+
+.cards{
+    background-color: rgb(44, 42, 42);
+    width: 180px;
+    padding: 8px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    font-size: 17pt;
+    font-family: Arial, Helvetica, sans-serif;
+    animation: aparecer 0.5s ease;
+    margin: auto;
+}
+.cards:hover{
+    background-color: rgb(59, 55, 55);
+}
+
+#container_cards{
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+
+#header{
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#dashboard{
+    text-align: center;
+}
+
+#search{
+    width: 500px;
+    background-color: rgb(31, 29, 29);
+    border: none;
+    border-radius: 80px;
+    padding: 6px;
+    box-shadow: 1px 1px 6px white;
+    color: white;
+}
+#search:hover{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    box-shadow: 1px 1px 6px rgb(0, 0, 0);
+}
+#search:focus{
+    outline: none;
+}
+
+#searchBtn{
+    margin-top: 20px;
+    width: 80px;
+    padding: 4px;
+    background-color: rgb(73, 70, 70);
+    border: none;
+    border-radius: 8px;
+    box-shadow: 1px 1px 6px white;
+    color: white;
+    font-size: 12pt;
+}
+#searchBtn:hover{
+    background-color: rgb(255, 254, 254);
+    color: black;
+    box-shadow: 1px 1px 6px rgb(0, 0, 0);
+}
+
+#errotxt{
+    color: red;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 12pt;
+}
+
+.card-name{
+    font-size: 13pt;
+    font-weight: bold;
+}
+
+.card-race{
+    font-size: 10pt;
+    color: rgb(255, 255, 255);
+}
+
+.card-affiliation{
+    background-color: white;
+    border: 1px solid green;
+    border-radius: 80px;
+    color: green;
+    font-size: 12pt;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    width: 100px;
+    margin: auto;
+    padding: 2px;
+}
+
+.card-ki{
+    font-size: 8pt;
+}
+
+#container {
+    max-width: 1200px;  /* ✅ em vez de 500px */
+    margin: auto;
+    padding: 0 20px;
+}
